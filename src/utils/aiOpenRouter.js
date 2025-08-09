@@ -58,14 +58,14 @@ export const getAIMoverFromOpenRouter = async (board) => {
   let move = await getMoveFromClaude();
 
   // ✅ Fallback #1: Preferred moves order (center → corners → sides)
-  if (move === null || board[move] !== null) {
+ /*  if (move === null || board[move] !== null) {
     const preferred = [4, 0, 2, 6, 8, 1, 3, 5, 7];
     const preferredMove = preferred.find(i => board[i] === null);
     if (preferredMove !== undefined) {
       move = preferredMove;
       console.log("Using preferred move fallback:", move);
     }
-  }
+  } */
 
   // ✅ Fallback #2: Minimax if still no move
   if (move === null || board[move] !== null) {
